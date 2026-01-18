@@ -1,0 +1,12 @@
+{
+  "name": "try-google-cal-tw-ics",
+  "version": "1.0.0",
+  "description": "Fetch and display Taiwan public holidays from Google Calendar ICS",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["taiwan", "holidays", "ics", "calendar"],
+  "license": "MIT"
+}
